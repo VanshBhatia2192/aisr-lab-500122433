@@ -1,0 +1,5 @@
+robot,n,success_rate,mean_steps,median_error_cm
+kuka_iiwa,8,1.0,49.75,0.14548248138234374
+franka_panda,8,1.0,45.875,0.13614098053093673
+xarm6,8,1.0,43.0,0.2821658234042888
+kuka_mini,8,0.125,45.0,2.436758159459993
