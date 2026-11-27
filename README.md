@@ -5,7 +5,7 @@
 | Name | Vansh Bhatia |
 | SAP ID | 500122433 |
 | Roll No. | R2142230235 |
-| Batch | A (B.Tech CSE AI & ML B1) |
+| Batch | 1 (B.Tech CSE AI & ML B1) |
 | Course teacher | Dr. Resham Raj Shivwanshi |
 | Semester | VII, Autumn 2026–27 |
 
